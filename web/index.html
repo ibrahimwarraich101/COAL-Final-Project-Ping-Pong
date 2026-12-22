@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ping Pong • Neon Arcade</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./game.js"></script>
+</head>
+<body>
+<main>
+<header>
+<h1><svg width="40" height="36" viewBox="0 0 40 36" aria-hidden="true"><path fill="#baff59" d="M0 10h6v23H0zM11 16h7v7h-7z"/><path fill="#ff7188" d="M30 2h6v23h-6z"/><path stroke="white" stroke-width="2" d="m21 15 6-5m-8 1 4-4"/></svg>PING <span>PONG</span></h1>
+<div class="modes" aria-label="Opponent"><button id="solo" aria-pressed="true">vs CPU</button><button id="duo" aria-pressed="false">2 Players</button></div>
+</header>
+<section>
+<div class="score" aria-live="polite"><strong>Player 1</strong><b id="left">0</b><small>FIRST TO 7</small><b id="right">0</b><strong id="opponent">CPU</strong></div>
+<canvas width="960" height="450" aria-label="Ping Pong court. Move with W and S or drag on the court."></canvas>
+<div class="controls"><div><kbd>W</kbd> <kbd>S</kbd> <span>Player 1</span></div><div id="hint">Drag on court to move</div><div id="second"><span>Player 2</span> <kbd>↑</kbd> <kbd>↓</kbd></div></div>
+</section>
+<footer><div role="status" id="status">Ready to play</div><button id="play">▶ Start match</button><button id="reset" aria-label="Reset match" title="Reset match">↻</button></footer>
+</main>
+</body></html>

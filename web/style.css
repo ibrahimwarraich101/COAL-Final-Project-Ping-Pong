@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 40%,#24183c,transparent 75%),#090910;color:#fcf8ff;font:600 15px Arial,sans-serif;display:grid;place-items:center;min-height:100svh}
+main{width:min(94vw,104vh,960px);padding:22px 0}
+header,footer,.controls,.score,.modes,h1{display:flex;align-items:center}
+header,.controls{justify-content:space-between}
+header{margin-bottom:22px}
+h1{margin:0;font:italic 1000 clamp(20px,4vw,38px) Arial,sans-serif;letter-spacing:-.06em;gap:.16em}
+h1 span{color:#baff59}
+svg{margin-right:6px}
+.modes,section,#reset{background:#171520;border:1px solid #393348;border-radius:14px}
+.modes{padding:4px}
+button{cursor:pointer;color:#c1bacf;background:transparent;font:inherit;padding:11px 18px;border:0;border-radius:10px}
+button:hover{filter:brightness(1.15);color:white}
+button[aria-pressed=true]{background:#39334c;color:white}
+section{overflow:hidden;box-shadow:0 20px 60px #0005}
+.score{padding:12px 4%;gap:4%;color:#baff59}
+strong{flex:1;font-size:clamp(14px,2vw,20px)}
+strong:last-child{text-align:right}
+#right,#opponent{color:#ff7188}
+b{font:bold clamp(32px,6vw,58px)/1 monospace}
+small,.controls,#status{font: bold 13px monospace;letter-spacing:.04em;color:#bbb5cc}
+canvas{display:block;width:100%;touch-action:none;border-block:2px solid #8d65cf;cursor:crosshair}
+.controls{padding:18px 4%}
+kbd{padding:4px 8px;background:#2a2737;border:1px solid #494354;border-bottom-width:3px;border-radius:5px;color:white}
+footer{margin-top:20px;gap:10px}
+#status{margin-right:auto;color:#e3dbf3}
+#play{background:#baff59;color:#10130c;padding:16px 30px;box-shadow:0 3px #79ac36}
+#reset{font-size:26px;padding:8px 14px}
+@media(max-width:620px){
+main{width:96vw}
+svg{width:25px;margin-right:1px}
+button{font-size:12px;padding:9px}
+small,.controls,#status{font-size:10px}
+.controls span{display:none}
+.controls{padding:14px 3%}
+kbd{padding:3px}
+#play{padding:14px}
+#reset{padding:5px 10px}
+canvas{height:clamp(230px,65vw,340px)}
+}
+@media(orientation:landscape) and (max-height:520px){
+main{width:min(95vw,145vh);padding:4px 0}
+header,footer{margin:4px 0}
+.controls{display:none}
+canvas{height:61vh}
+.score{padding:3px 4%}
+b{font-size:24px}
+button,#play,#reset{padding:6px 10px;font-size:13px}
+h1{font-size:22px}
+}
